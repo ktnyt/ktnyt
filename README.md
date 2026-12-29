@@ -8,6 +8,6 @@ A Go advocate, scientific software developer, and all-round engineer. Familiar, 
 - She/Her/They/Them
 
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/ktnyt" target="_blank" rel="noopener noreferrer"><img alt="ktnytのLAPRASでのスコアは次の通りです: エンジニアリング: 4.09 / 5.0, ビジネス: 3.48 / 5.0, インフルエンス: 3.8 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=4.09&b=3.48&i=3.8&b1=%23f08d9a&b2=%23ffcfd5&i1=%23f97f90&i2=%23ffc7cd&l=ja" width="400" ></a>  
-Last Updated on 12/28/2026, 12:24:27 AM</p>
+<p ><a href="https://lapras.com/public/ktnyt" target="_blank" rel="noopener noreferrer"><img alt="ktnytのLAPRASでのスコアは次の通りです: エンジニアリング: 3.98 / 5.0, ビジネス: 3.48 / 5.0, インフルエンス: 3.8 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.98&b=3.48&i=3.8&b1=%23f08d9a&b2=%23ffcfd5&i1=%23f97f90&i2=%23ffc7cd&l=ja" width="400" ></a>  
+Last Updated on 12/29/2026, 12:26:15 AM</p>
 <!--END_SECTION:lapras-card-->
